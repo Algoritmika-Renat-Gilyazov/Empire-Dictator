@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19403, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: TextLocalization Shared Data
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.SharedTableData
+  m_TableCollectionName: TextLocalization
+  m_TableCollectionNameGuid: 9e43382bb1ea26449bafc69c979d4556
+  m_KeyGenerator:
+    rid: 3996186654241456134
+  m_Entries:
+  - m_Id: 925413263496953856
+    m_Key: menu.newGame
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 925413376659275776
+    m_Key: menu.loadGame
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 925413529898172416
+    m_Key: menu.settings
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 925413628053274624
+    m_Key: menu.quit
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 3996186654241456134
+      type: {class: DistributedUIDGenerator, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_CustomEpoch: 1577836800000

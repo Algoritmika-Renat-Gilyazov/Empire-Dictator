@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: TextLocalization_en
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: en
+  m_SharedData: {fileID: 11400000, guid: b3228c17c181e464caa7445783c7bf4b, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 3996186654241456136
+  - rid: 3996186654241456138
+  - rid: 3996186654241456140
+  - rid: 3996186654241456142
+  references:
+    version: 2
+    RefIds:
+    - rid: 3996186654241456136
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925413263496953856
+        m_Metadata:
+          m_Items: []
+        m_Value: New Game
+    - rid: 3996186654241456138
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925413376659275776
+        m_Metadata:
+          m_Items: []
+        m_Value: Load Game(indev)
+    - rid: 3996186654241456140
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925413529898172416
+        m_Metadata:
+          m_Items: []
+        m_Value: Settings
+    - rid: 3996186654241456142
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925413628053274624
+        m_Metadata:
+          m_Items: []
+        m_Value: Quit

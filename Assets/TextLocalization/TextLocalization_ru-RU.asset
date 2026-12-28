@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: TextLocalization_ru-RU
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: ru-RU
+  m_SharedData: {fileID: 11400000, guid: b3228c17c181e464caa7445783c7bf4b, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 3996186654241456137
+  - rid: 3996186654241456139
+  - rid: 3996186654241456141
+  - rid: 3996186654241456143
+  references:
+    version: 2
+    RefIds:
+    - rid: 3996186654241456137
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925413263496953856
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u041D\u043E\u0432\u0430\u044F \u0418\u0433\u0440\u0430"
+    - rid: 3996186654241456139
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925413376659275776
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0417\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044C \u0438\u0433\u0440\u0443(\u0432 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0435)"
+    - rid: 3996186654241456141
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925413529898172416
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438"
+    - rid: 3996186654241456143
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925413628053274624
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0412\u044B\u0439\u0442\u0438"

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19401, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: TextLocalization
+  m_EditorClassIdentifier: UnityEditor.LocalizationRuntimeModule.dll::Unity.Localization.Editor.ResourceTableCollection
+  m_SharedData: {fileID: 11400000, guid: b3228c17c181e464caa7445783c7bf4b, type: 2}
+  m_Tables:
+  - {fileID: 11400000, guid: e5dbea5304108fb46ad1deaf125c5b1f, type: 2}
+  - {fileID: 11400000, guid: 2871e92d0d57c3145aee1a647632cb21, type: 2}
+  m_ProviderId: Unity.Localization.Providers.ReferencedAssetProvider
+  m_Extensions: []
+  references:
+    version: 2
+    RefIds: []
